@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-24T00:13:28Z",
+  "updated": "2026-12-25T00:03:20Z",
   "checks": [
     {
       "id": "painel",
       "name": "Painel",
       "ok": false,
       "code": "503",
-      "ms": 161
+      "ms": 303
     },
     {
       "id": "api",
       "name": "API",
       "ok": false,
       "code": "503",
-      "ms": 149
+      "ms": 596
     },
     {
       "id": "docs",
       "name": "Documentação",
       "ok": false,
       "code": "503",
-      "ms": 174
+      "ms": 319
     },
     {
       "id": "proxy",
       "name": "Proxy dos domínios",
       "ok": true,
       "code": "404",
-      "ms": 3
+      "ms": 421
     }
   ]
 }
